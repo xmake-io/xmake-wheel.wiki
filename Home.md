@@ -1,4 +1,4 @@
-Wheels which provide binary programs.
+Wheels which provide binary programs. Usually use prefixs `-wheel`/`-pypi`/`-python-distributions`.
 
 ## Build Systems
 
