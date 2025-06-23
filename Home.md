@@ -1,4 +1,4 @@
-Wheels which provide binary programs. Usually use prefixs `-wheel`/`-pypi`/`-python-distributions` in their git repository names.
+Wheels which provide binary programs. Usually use suffixes `-wheel`/`-pypi`/`-python-distributions` in their git repository names.
 
 ## Build Systems
 
