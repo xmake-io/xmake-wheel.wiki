@@ -1,23 +1,27 @@
-Wheels which provide binary programs. Usually use prefixs `-wheel`/`-pypi`/`-python-distributions`.
+Wheels which provide binary programs. Usually use prefixs `-wheel`/`-pypi`/`-python-distributions` in their git repository names.
 
 ## Build Systems
 
-- [cmake-python-distributions](https://github.com/scikit-build/cmake-python-distributions)
-- [ninja-python-distributions](https://github.com/scikit-build/ninja-python-distributions)
-- [xmake-wheel](https://github.com/xmake-io/xmake-wheel)
-- [gnumake-wheel](https://github.com/xmake-io/gnumake-wheel)
+- [cmake](https://pypi.org/project/cmake)
+- [ninja](https://pypi.org/project/ninja/)
+- [xmake](https://pypi.org/project/xmake-wheel/)
+- [gnumake](https://pypi.org/project/gnumake/)
 
 ## Linters
 
-- [cppcheck-wheel](https://github.com/msclock/cppcheck-wheel)
+- [cppcheck](https://pypi.org/project/cppcheck/)
 
 ## Formatters
 
-- [astyle-wheel](https://github.com/Freed-Wu/astyle-wheel)
-- [clang-format-wheel](https://github.com/ssciwr/clang-format-wheel)
+- [astyle](https://pypi.org/project/astyle/)
+- [clang-format](https://pypi.org/project/clang-format/)
+
+## Languages
+
+- [nodejs](https://pypi.org/project/nodejs-wheel/)
+- [perl5](https://pypi.org/project/perl5/)
 
 ## Misc
 
-- [patchelf-pypi](https://github.com/mayeut/patchelf-pypi): used by
+- [patchelf](https://pypi.org/project/patchelf/): used by
   [cibuildwheel](https://github.com/pypa/cibuildwheel)
-- [nodejs-wheel](https://pypi.org/project/nodejs-wheel)
