@@ -6,6 +6,7 @@ Wheels which provide binary programs. Usually use suffixes `-wheel`/`-pypi`/`-py
 - [ninja](https://pypi.org/project/ninja/)
 - [xmake](https://pypi.org/project/xmake-wheel/)
 - [gnumake](https://pypi.org/project/gnumake/)
+- [uv](https://pypi.org/project/uv/)
 
 ## Linters
 
@@ -13,6 +14,7 @@ Wheels which provide binary programs. Usually use suffixes `-wheel`/`-pypi`/`-py
 
 ## Formatters
 
+- [ruff](https://pypi.org/project/ruff/)
 - [astyle](https://pypi.org/project/astyle/)
 - [clang-format](https://pypi.org/project/clang-format/)
 
